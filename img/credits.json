@@ -1,0 +1,37 @@
+[
+ {
+  "file": "dish1.webp",
+  "title": "Typical Cold Plate",
+  "creator": "Steve tilley",
+  "license": "BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=48473602"
+ },
+ {
+  "file": "dish2.webp",
+  "title": "File:Flickr wordridden 3397801155--Chicken fried steak.jpg",
+  "creator": "Jessica from Hove, United Kingdom",
+  "license": "BY 2.0",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=7557533"
+ },
+ {
+  "file": "room.webp",
+  "title": "A cozy cafe interior with pink walls features three vibrant paintings. Each painting depicts a woman with colorful attire and accessories. Below the paintings, there are white tables, metal chairs, small floral centerpieces, and dimly lit candles, creating a warm ambiance. Modern chandeliers with multiple exposed bulbs hang from the ceiling.",
+  "creator": "Dan Knauss",
+  "license": "CC0 1.0",
+  "source": "https://wordpress.org/photos/photo/37567bb97b/"
+ },
+ {
+  "file": "hero.webp",
+  "title": "File:Brick-oven-thumbnail.jpg",
+  "creator": "Beboplu",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brick-oven-thumbnail.jpg"
+ },
+ {
+  "file": "bread.webp",
+  "title": "File:Rustic Indian Millet Flatbread Meal with Spiced Dry Rajasthani Ker Sangri Curry, Raw Onion, and Creamy Kalakand.jpg",
+  "creator": "Compassfoodie",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rustic_Indian_Millet_Flatbread_Meal_with_Spiced_Dry_Rajasthani_Ker_Sangri_Curry,_Raw_Onion,_and_Creamy_Kalakand.jpg"
+ }
+]
